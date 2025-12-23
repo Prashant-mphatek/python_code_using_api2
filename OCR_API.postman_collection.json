@@ -1,0 +1,400 @@
+{
+  "info": {
+    "name": "PDF OCR API",
+    "description": "API for processing PDF documents with OCR using Mistral model",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "PDF_OCR_API_v1"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["health"]
+        },
+        "description": "Check if API and Ollama OCR service are running"
+      },
+      "response": [
+        {
+          "name": "Healthy Response",
+          "originalRequest": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/health",
+              "host": ["{{baseUrl}}"],
+              "path": ["health"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"status\": \"healthy\",\n  \"ollama\": {\n    \"status\": \"running\",\n    \"message\": \"Ollama is running\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Root Endpoint",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/",
+          "host": ["{{baseUrl}}"],
+          "path": [""]
+        },
+        "description": "Get API information and available endpoints"
+      },
+      "response": [
+        {
+          "name": "Success Response",
+          "originalRequest": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/",
+              "host": ["{{baseUrl}}"],
+              "path": [""]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"message\": \"PDF OCR API\",\n  \"version\": \"1.0.0\",\n  \"endpoints\": {\n    \"health\": \"/health\",\n    \"upload\": \"/upload\",\n    \"process\": \"/process\",\n    \"files\": \"/files\",\n    \"download\": \"/download/{filename}\"\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Upload Files Only",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "files",
+              "type": "file",
+              "src": [],
+              "description": "PDF files to upload (select one or more)"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/upload",
+          "host": ["{{baseUrl}}"],
+          "path": ["upload"]
+        },
+        "description": "Upload PDF files without processing. Files are saved to the uploads directory."
+      },
+      "response": [
+        {
+          "name": "Success Response",
+          "originalRequest": {
+            "method": "POST",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "files",
+                  "type": "file",
+                  "src": "document.pdf"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/upload",
+              "host": ["{{baseUrl}}"],
+              "path": ["upload"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "body": "{\n  \"message\": \"Successfully uploaded 1 file(s)\",\n  \"files\": [\n    {\n      \"filename\": \"document.pdf\",\n      \"path\": \"uploads/document.pdf\",\n      \"size\": 245760\n    }\n  ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Process PDFs with OCR",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "files",
+              "type": "file",
+              "src": [],
+              "description": "PDF files to process (select one or more)"
+            },
+            {
+              "key": "model_name",
+              "value": "ministral-3:14b",
+              "type": "text",
+              "description": "OCR model name (optional)"
+            },
+            {
+              "key": "dpi",
+              "value": "150",
+              "type": "text",
+              "description": "DPI for PDF conversion (optional)"
+            },
+            {
+              "key": "max_workers",
+              "value": "4",
+              "type": "text",
+              "description": "Number of parallel workers (optional)"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/process",
+          "host": ["{{baseUrl}}"],
+          "path": ["process"]
+        },
+        "description": "Upload and process PDF files with OCR. Returns processing results including OCR output filename."
+      },
+      "response": [
+        {
+          "name": "Success Response",
+          "originalRequest": {
+            "method": "POST",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "files",
+                  "type": "file",
+                  "src": "document.pdf"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/process",
+              "host": ["{{baseUrl}}"],
+              "path": ["process"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "body": "[\n  {\n    \"filename\": \"document.pdf\",\n    \"status\": \"success\",\n    \"message\": \"OCR completed successfully\",\n    \"total_pages\": 5,\n    \"successful_pages\": 5,\n    \"total_time\": 23.45,\n    \"output_file\": \"OCR_document_20231215_143022.txt\"\n  }\n]"
+        },
+        {
+          "name": "Error Response",
+          "originalRequest": {
+            "method": "POST",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "files",
+                  "type": "file",
+                  "src": "invalid.pdf"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/process",
+              "host": ["{{baseUrl}}"],
+              "path": ["process"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "body": "[\n  {\n    \"filename\": \"invalid.pdf\",\n    \"status\": \"error\",\n    \"message\": \"Error converting PDF: Unable to read PDF file\",\n    \"total_pages\": 0,\n    \"successful_pages\": 0,\n    \"total_time\": 0,\n    \"output_file\": null\n  }\n]"
+        }
+      ]
+    },
+    {
+      "name": "List OCR Files",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/files",
+          "host": ["{{baseUrl}}"],
+          "path": ["files"]
+        },
+        "description": "Get list of all processed OCR output files"
+      },
+      "response": [
+        {
+          "name": "Success Response",
+          "originalRequest": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/files",
+              "host": ["{{baseUrl}}"],
+              "path": ["files"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "body": "[\n  {\n    \"filename\": \"OCR_document_20231215_143022.txt\",\n    \"size\": 12345,\n    \"created_at\": \"2023-12-15T14:30:22\",\n    \"pdf_name\": \"document.pdf\"\n  },\n  {\n    \"filename\": \"OCR_report_20231215_150000.txt\",\n    \"size\": 8900,\n    \"created_at\": \"2023-12-15T15:00:00\",\n    \"pdf_name\": \"report.pdf\"\n  }\n]"
+        }
+      ]
+    },
+    {
+      "name": "Download OCR File",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/download/:filename",
+          "host": ["{{baseUrl}}"],
+          "path": ["download", ":filename"],
+          "variable": [
+            {
+              "key": "filename",
+              "value": "OCR_document_20231215_143022.txt",
+              "description": "OCR output filename from /process response"
+            }
+          ]
+        },
+        "description": "Download OCR text output file. Returns plain text content."
+      },
+      "response": [
+        {
+          "name": "Success Response",
+          "originalRequest": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/download/OCR_document_20231215_143022.txt",
+              "host": ["{{baseUrl}}"],
+              "path": ["download", "OCR_document_20231215_143022.txt"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "text",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "text/plain"
+            }
+          ],
+          "body": "OCR Extraction from: document.pdf\nModel: ministral-3:14b\nTotal Pages: 5\n...\n\n--- Page 1 ---\n\nExtracted text content here...\n"
+        },
+        {
+          "name": "File Not Found",
+          "originalRequest": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/download/nonexistent.txt",
+              "host": ["{{baseUrl}}"],
+              "path": ["download", "nonexistent.txt"]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": "json",
+          "body": "{\n  \"detail\": \"File not found\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Delete OCR File",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/files/:filename",
+          "host": ["{{baseUrl}}"],
+          "path": ["files", ":filename"],
+          "variable": [
+            {
+              "key": "filename",
+              "value": "OCR_document_20231215_143022.txt",
+              "description": "OCR output filename to delete"
+            }
+          ]
+        },
+        "description": "Delete a processed OCR output file"
+      },
+      "response": [
+        {
+          "name": "Success Response",
+          "originalRequest": {
+            "method": "DELETE",
+            "url": {
+              "raw": "{{baseUrl}}/files/OCR_document_20231215_143022.txt",
+              "host": ["{{baseUrl}}"],
+              "path": ["files", "OCR_document_20231215_143022.txt"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "body": "{\n  \"message\": \"File OCR_document_20231215_143022.txt deleted successfully\"\n}"
+        },
+        {
+          "name": "File Not Found",
+          "originalRequest": {
+            "method": "DELETE",
+            "url": {
+              "raw": "{{baseUrl}}/files/nonexistent.txt",
+              "host": ["{{baseUrl}}"],
+              "path": ["files", "nonexistent.txt"]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": "json",
+          "body": "{\n  \"detail\": \"File not found\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "API Documentation (Swagger)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/docs",
+          "host": ["{{baseUrl}}"],
+          "path": ["docs"]
+        },
+        "description": "Open interactive API documentation (Swagger UI)"
+      }
+    },
+    {
+      "name": "API Documentation (ReDoc)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/redoc",
+          "host": ["{{baseUrl}}"],
+          "path": ["redoc"]
+        },
+        "description": "Open alternative API documentation (ReDoc)"
+      }
+    }
+  ]
+}

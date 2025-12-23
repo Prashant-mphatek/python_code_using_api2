@@ -1,0 +1,672 @@
+OCR Extraction from: BrightRock - Forrest Gorczany's Cover Proposal - reference 109967710.pdf
+Model: ministral-3:14b
+Total Pages: 22
+Processing mode: Parallel (4 workers)
+================================================================================
+
+--- Page 1 ---
+
+Here is the extracted text from the document image, preserving the structure and formatting:
+
+---
+
+# Forrest Gorczany
+## Cover Proposal
+
+---
+
+**Cover Proposal type:** Servicing
+**Date of proposal:** 2 December 2025
+**Date the policy changes will take effect:** 1 August 2019
+**Cover Proposal number:** 109967710
+
+---
+
+### Your details
+
+#### Main life insured
+
+| **Name:**                     | Forrest Gorczany (Male, Non-smoker) |
+|-------------------------------|--------------------------------------|
+| **Date of birth:**            | 3 July 1965                          |
+| **National identification number:** | 6507039720089                     |
+| **Occupation:**               | Business owner (<10% travel and <10% manual work) |
+| **Lifestyle classification:** | Professional                          |
+| **Professional status:**      | Yes                                  |
+| **Monthly income (before tax and deductions):** | R70,000.00                     |
+| **Monthly income (after tax and deductions):**   | R55,300.00                     |
+| **Chosen retirement age:**    | 65                                   |
+
+---
+
+BrightRock Life Ltd is a licensed financial services provider and life insurer. Company registration no: 1996/014618/06, FSP 11643.
+Copyright © December 2025 BrightRock. All rights reserved. Terms and conditions apply. Version 10.0.
+
+---
+Cover Proposal number: 109967710
+Page 1 of 22
+
+---
+================================================================================
+
+--- Page 2 ---
+
+Here is the extracted text from the document image, preserving the formatting and structure:
+
+---
+
+# About this Cover Proposal
+
+This proposal tells you what BrightRock cover your financial adviser recommends for you, how much the cover will cost and how it will grow over time. If you like the proposal, please tell your financial adviser you want to go ahead with it. You can print the acceptance page to confirm in writing that you want to go ahead. We can also call you to confirm that you want to go ahead with the proposal – you must let your financial adviser know if you want us to call you. This proposal is valid for 30 days from the date it was generated.
+
+Because this proposal is the foundation on which we’ll build your BrightRock policy, it’s important that you check all your details carefully. If anything’s missing or incorrect, please tell your financial adviser right away.
+
+---
+
+**Click on the section you want to read:**
+
+| Summary          | Your cover and key features | Growth projections | About your rights | Accepting this Cover Proposal |
+|------------------|-----------------------------|--------------------|-------------------|-------------------------------|
+
+---
+
+Cover Proposal number: 109967710
+
+Page 2 of 22
+
+---
+**BRIGHTROCK** (logo)
+================================================================================
+
+--- Page 3 ---
+
+# Summary
+
+---
+
+## Value of your cover
+
+**Cover for an illness or injury with a financial impact:**
+
+|                                   | That you can recover from |                     | That’s permanent |                     | That’s caused by death |                     |
+|-----------------------------------|----------------------------|---------------------|------------------|---------------------|------------------------|---------------------|
+|                                   | Cover                      | Monthly premium     | Cover            | Monthly premium     | Cover                  | Monthly premium     |
+| Value of cover for household,     | R0                         | R0.00               | R5,000,000 lump-sum | R871.75           | R5,000,000 lump-sum    | R1,225.18           |
+| childcare, healthcare, debt and  |                            |                     |                  |                     |                        |                     |
+| death-related needs              |                            |                     |                  |                     |                        |                     |
+
+*This table shows the value of your lump-sum cover together with the equivalent monthly pay-outs (excluding the equivalent monthly pay-outs for any debt cover that you selected as a lump-sum). We’ve included the lump-sum value just to give you an indication of what your regular monthly pay-outs are worth in today’s money. It’s important to remember that only where you’ve chosen your household, childcare and healthcare needs as lump-sum pay-outs do you actually have the option to change your lump-sum cover to a regular monthly pay-out at claim stage.*
+
+---
+
+## Definition sets and policy structure
+
+**Permanent expenses clinical definition set:** Permanent Standard
+
+**Total premium (including the policy fee):** R2,116.93
+
+**Yearly base increase:** 0.0%
+
+**Yearly premium increase:** 0.0%
+
+**Premium settlement option:** No
+
+**Defined age adjuster:** Yes
+
+**Additional 10-yearly increase:** No
+
+**Type of cover:** Business Cover
+
+**Rate set:** 40
+
+---
+Cover Proposal number: 109967710
+Page 3 of 22
+================================================================================
+
+--- Page 4 ---
+
+Here is the extracted text from the document image, preserving the structure and formatting:
+
+---
+
+### About your cover
+
+**Forrest, 54 age next birthday**
+
+| Cover for an illness or injury with a financial impact: |                     |                     |                     |                     |
+|----------------------------------------------------------|---------------------|---------------------|---------------------|---------------------|
+|                                                          | That you can recover from |                     | That's permanent    |                     | That's caused by death |                     |
+|                                                          | Cover               | Monthly premium    | Cover               | Monthly premium    | Cover               | Monthly premium    |
+| **Debt needs**                                          | R0                  | R0.00              | R5,000,000          | R871.75            | R5,000,000          | R1,225.18          |
+| **Debt:**                                               | Business assurance  |                     |                     |                     |                     |                     |
+| **Cover option:**                                       | Capital             |                     |                     |                     |                     |                     |
+| **Debt term:**                                          | 36 months           |                     |                     |                     |                     |                     |
+| **Premium increase:**                                   | 0% pa               |                     |                     |                     |                     |                     |
+
+| Pay-out option:                                         |                     | Pay-out option:     |                     | Pay-out option:     |                     |
+|----------------------------------------------------------|---------------------|---------------------|---------------------|---------------------|---------------------|
+|                                                          |                     | Lump-sum            |                     | Accelerated         |                     | Lump-sum            |
+
+**Total premium (excluding policy fee of R20.00)**
+R2,096.93
+
+---
+
+**Cover Proposal number:** 109967710
+**Page 4 of 22**
+================================================================================
+
+--- Page 5 ---
+
+Here is the extracted text from the document image, formatted to preserve the structure and tables:
+
+---
+
+### Underwriting terms
+
+#### Cover Summary
+
+| Cover for an illness or injury with a financial impact: | That you can recover from | That's permanent | That's caused by death |
+|--------------------------------------------------------|----------------------------|------------------|------------------------|
+|                                                        | Additional charge | Exclusions | Additional charge | Exclusions | Additional charge | Exclusions |
+| Cover for household, childcare, healthcare, debt and death-related needs | Not selected | No | Yes (1*) | No | No |
+| Additional expense needs | Not selected | Not selected | Not selected | No | No |
+
+---
+
+### Forrest Gorczany’s cover exclusions
+
+| Exclusion number | Type of exclusion | What it means |
+|------------------|-------------------|---------------|
+| 1                | Medical           | BrightRock will not cover claims for an illness or injury that arises out of an existing disease or disorder of the cervical spine, including problems with, or treatment for, the intervertebral discs, joints, nerve roots, cervical spinal cord, supportive musculature and ligaments, or neurological complications. Please rest assured, we won’t use this exclusion to reject a valid claim that is unrelated to the existing condition we have excluded. We assess every claim separately, taking all relevant facts into consideration to ensure a fair decision. If the existing condition that we’ve excluded here did not contribute to, or increase your risk, of a new illness or injury that you’re claiming for, we will still pay valid claims. For example, if you hurt your spine in an accident, you can still receive a pay-out if your existing condition has not contributed to this injury and it meets our claims criteria. However, if your existing condition contributed to the injury you suffered in the accident, then we will not pay the claim. |
+
+---
+Cover Proposal number: 109967710
+Page 5 of 22
+================================================================================
+
+--- Page 6 ---
+
+Here is the extracted text from the document image, preserving the formatting and structure:
+
+---
+
+### Premium projections for this policy
+
+Here, we show you the full monthly premiums and how they will change in years to come. We show the projected increases as a percentage, but also show the monthly premium amount in rands. For even more detailed information on future premiums and cover, go to "Growth Projections".
+
+| Date               | Forrest Gorczany's age next (at policy anniversary) | Total premium (excluding BrightRock policy fee of R20.00) | Yearly change in your total premium – % |
+|--------------------|----------------------------------------------------|----------------------------------------------------------|------------------------------------------|
+| 1 August 2019      | 54                                                 | R2,096.93                                               | -                                        |
+| 1 June 2020        | 55                                                 | R2,096.93                                               | 0%                                       |
+| 1 June 2021        | 56                                                 | R2,096.93                                               | 0%                                       |
+| 1 June 2022        | 57                                                 | R2,096.93                                               | 0%                                       |
+
+The premium projections assume that premiums are not converted when the need stops.
+
+### Your financial adviser
+
+**Financial Services Provider:** Riley Financial Solutions (pty) Ltd
+
+**Financial adviser (Representative):** Zoe Riley
+
+*Because you and your financial adviser have made changes to your existing BrightRock policy, the commission payable will not reflect. We will work out the commission amount due (if any) to your financial adviser based on the specific changes you’re making and will inform your financial adviser of this amount when we activate your cover.
+
+---
+Cover Proposal number: 109967710
+Page 6 of 22
+================================================================================
+
+--- Page 7 ---
+
+Here is the extracted text from the document image, preserving the structure and formatting:
+
+---
+
+# Your cover and key features
+
+------------------------------------------------------------
+
+This section explains your policy in action. In other words, what happens when you claim, what you can claim for, and how we pay claims. We’ll tell you about our claims criteria and what you’ll get, what’s not covered (exclusions) and what effect a claim will have on the rest of your policy. We consider each of these topics across the types of claims you choose cover for, namely:
+
+| Click on the section you want to read: |
+|----------------------------------------|
+| [Permanent expenses cover](#)          |
+| [Death cover](#)                       |
+| [Other key features of needs cover](#) |
+| [Our general exclusions and what we don’t pay out for](#) |
+
+---
+
+Cover Proposal number: 109967710
+
+Page 7 of 22
+
+---
+**Navigation:**
+- [Home](#)
+- [Back to the start of this section](#)
+================================================================================
+
+--- Page 8 ---
+
+# Permanent expenses cover
+
+Covers your regular, ongoing expenses if you suffer an illness or an injury that’s severe enough to permanently disable you. You chose the following option:
+
+**Permanent Standard** – pays out 100% of the cover selected if your claim meets our clinical claims criteria, and includes occupational assessment criteria through the Job Fitness Test and the Personal Job Fitness Test.
+
+Please click on the link under permanent expenses cover in “Definition sets and policy structure” in the “Summary” section of this Cover Proposal to see a full list of all the clinical definitions and claims criteria for the option you’ve selected.
+
+Where your claim event doesn’t meet the claim criteria under any of our clinical definitions, we can still assess you under our objective occupation assessments:
+
+1. The **Job Fitness Test**, should you be unable to work in your current occupation. The Job Fitness Test is an objective test that uses a points-based system to assess whether you can do the specific activities you need to do to work in the occupation you were doing at the time of the claim event.
+
+2. The **Personal Job Fitness Test**, should you be unable to work in your own, specific occupation. The Personal Job Fitness Test is an objective test that assesses whether you can do the specific activities you need to do to work in your own, specific job that you were doing at the time of the claim event.
+
+We won’t reduce your pay-outs by any active income you’ve earned in claim (in other words, while you were receiving any claims pay-outs).
+
+Our permanent expenses cover has no general survival or waiting period. As soon as an illness or injury meets our claims criteria we will pay the claim.
+
+Once we have approved your regular monthly pay-outs for a permanent expenses claim, we will never reassess your claim or pay-outs. The only time that we would stop your recurring pay-outs for a permanent expenses claim is on the date that the pay-out is meant to stop, provided that you are still alive, or on your death if you pass away before reaching that date.
+
+The permanent expenses cover that you bought under debt needs (Business assurance) is accelerated cover as there is death cover on the same debt. Accelerated cover means that a claim paid will reduce your death cover by the amount paid.
+
+For full details on the period that you have cover for, when your cover will end, and how much you’re covered for, please go to the “Summary” section of this Cover Proposal.
+
+---
+Cover Proposal number: 109967710
+Page 8 of 22
+================================================================================
+
+--- Page 9 ---
+
+# Death cover
+
+Cover that pays out when you die. This cover can also pay out on terminal illness, if it’s confirmed that you have a year or less to live.
+
+Up to R50,000 of your selected death cover amount pays within two working days of our receiving the necessary supporting documentation (as long as the cause of death is not related to a crime, suspected suicide, or non-disclosure).
+
+For cover structured for business purposes, for example buy and sell cover, keyperson cover or contingent liability cover, there is no cover for the death of any of the life insured's children.
+
+If you are admitted to hospital for 20 or more consecutive days in the three months before your death, we’ll pay out an additional R50,000 to your beneficiaries. This pay-out can help them meet any unforeseen hospital bills they may need to pay after your death. This is a standalone pay-out and won’t reduce any of your other death cover. If you have an existing BrightRock policy and are adding death cover to your policy without medical underwriting, or upgrading to the latest rate set from a rate set where you didn’t have this cover, a 12-month waiting period will apply to your hospital costs pay-out. This means your beneficiaries won’t receive the pay-out for hospital costs if you should die within the first 12 months of adding the death cover to your policy or servicing to latest rates without medical underwriting.
+
+---
+Cover Proposal number: 109967710
+Page 9 of 22
+================================================================================
+
+--- Page 10 ---
+
+Here is the extracted text from the document image, preserving the structure and formatting:
+
+---
+
+### Other key features of your cover
+
+- The cover conversion facility is automatically available when your needs change, at no extra charge. It allows you to redirect your premium for cover you no longer need to buy cover – free of medical underwriting – for another financial need or other insured event. You can use it at any time after you’ve had your cover for three years when your needs change to get more cover when you need it, without increasing your monthly premiums. The cover conversion facility is unique to BrightRock. Certain claims that happen after the policy start date will result in this facility falling away, but you can always convert premiums for death cover to buy more death cover. The cover conversion facility is subject to terms and conditions – your BrightRock Owner’s Manual contains full details.
+
+- The extra cover buy-up facility makes it easy to add cover later, free of medical underwriting, guaranteeing your future insurability up to a specific rand amount. Certain claims that happen after the policy start date will result in this facility falling away. The extra cover buy-up facility is subject to terms and conditions – your BrightRock Owner’s Manual contains full details.
+
+- The start date of your policy will always be the first of a month. If your policy is activated in the month immediately before your policy start date, you’ll have automatic cover from the activation date up to and including the last day of that month. There won’t be any automatic cover if your policy start date is more than a full month after your activation date, whatever the reason for this may be, including the default start date on your Cover Proposal, a change you made to the start date on your Cover Proposal, or a change made during the underwriting or new business process. This automatic cover period will never be longer than the full calendar month before your policy start date.
+
+  Once your policy has been activated, if you or anyone else (for example, your financial adviser) changes your policy start date to any date other than the first of the month immediately following activation, you won’t qualify for any automatic cover. You will also have no automatic cover between the period that your policy was activated and when you asked for the start date to be moved. If you make a change to your policy at any time after the policy start date (including moving the policy start date, making any servicing changes, adding cover using the extra cover buy-up or purchasing cover through the cover conversion facility), automatic cover will not apply, and the effective date for these types of changes will always be the date that the changes happen, not before.
+
+- For all premiums we guarantee that for the first 10 years from the date that the policy starts, premiums will not go up by more than the expected increases shown in the premium projections. After 10 years, we may adjust the premiums to go up by more on that policy anniversary than the increase we’ve priced and shown, but if we do, it won’t be by more than an extra 20%.
+
+- Your cover will continue while you are on special leave, for a maximum of 12 months. Special leave is when you are away from work for an extended period of time, for example, on a sabbatical, extended study leave, or extended maternity leave. Check your BrightRock Owner’s Manual, which you’ll receive when we activate your policy, for the details of how your cover pays while on special leave.
+
+- When it comes to income tax, your BrightRock premiums are not tax deductible and you won’t pay income tax on your pay-out. However, depending on your policy structure, other taxes may apply such as estate duty. Please discuss any tax matters with your adviser and check with them if any pay-out is taxable.
+
+---
+Cover Proposal number: 109967710
+Page 10 of 22
+================================================================================
+
+--- Page 11 ---
+
+Here is the extracted text from the document image, preserving the structure and formatting:
+
+---
+
+# Our general exclusions and what we don’t pay out for
+
+BrightRock will always pay valid claims quickly and fairly. But to protect our policyholders and ourselves from unreasonable risk, we have the right to turn down your claims, increase your premiums or even cancel your policy if:
+
+1. You didn’t tell us the truth or left out important information when you signed up with us. You must tell us everything about your health and medical history, the work you do, the sports activities and hobbies you participate in, and whether you smoke.
+
+2. You don’t tell us when you start participating regularly in aviation-related activities (activities involving piloting or training to pilot any motorised aircraft) activities, including any form of aviation as an occupation. This also applies if you're currently a pilot and change your duties or employer.
+
+3. You or any life covered on this policy take your own life within two years of buying, reinstating or increasing the cover on this life insurance policy. If this BrightRock policy will replace an existing life insurance policy with a two-year suicide exclusion, we’ll take this into account. We’ll give you the benefit of the period you’ve already had cover. For example, if you’ve had your existing policy for six months, we’ll exclude suicide for the first 18 months. This applies only if your BrightRock cover is the same value or lower than the value of the cover you’ve already got. If you have already cancelled your existing policy and you have been without cover for more than two months, then the full two-year suicide exclusion will apply to your BrightRock policy.
+
+4. We won’t cover your claim or a claim for any other life covered on this policy if the reason you became ill or were injured is linked to (these exclusions do not apply to death cover – the only exclusion on death cover is noted in the point above):
+   - Wilful self-inflicted injury or illness, including attempted suicide.
+   - Taking part in war, terrorism, invasion, seizing of power, overthrowing or influencing any government by force.
+   - Committing a crime involving the intended theft, damage or loss of another individual’s property, or a crime involving intended violence, abuse or any form of harm to another individual, where the client is convicted of the crime.
+
+You must tell us about certain changes to the life insured’s health, work duties, lifestyle and hobbies.
+
+If any of the details given to us changes before the date the cover starts with BrightRock (including before any automatic cover period, if applicable), you must tell us. We need to know if any of the insured lives:
+
+- Travel to another country
+- Change their job
+- Change the duties of their job
+- Take up a risky hobby
+- Start smoking, using tobacco products, or vaping
+- Get sick or experience any other health changes.
+
+If you don’t tell us about the changes we’ve explained above, we could:
+- Refuse your claim
+- Reduce your claim payment
+- Void your policy
+- Reconstruct your policy.
+
+Once cover with us starts, we need to know if the people insured on the policy make any of the following lifestyle changes:
+- Take up aviation or any form of motorised flying as an occupation, or change their aviation duties if they currently work as a pilot (including their employer).
+- Move to another country or intend to travel outside the borders of South Africa for business reasons for longer than 30 consecutive days.
+- Take up flying as a hobby or any other pastime that involves flying or aviation. By this, we mean activities where they are the pilot of a motorised aircraft or are training to pilot a motorised aircraft.
+- Go on special leave if they are self-employed.
+
+---
+================================================================================
+
+--- Page 12 ---
+
+Here is the extracted text from the document image, preserving the structure and formatting:
+
+---
+
+If you don’t tell us about the changes we’ve explained above, we could:
+- Refuse your claim
+- Reduce your claim payment
+- Void your policy
+- Reconstruct your policy.
+
+However, you don’t have to tell us about any of the changes listed below as long as we have the full details when you sign up with us. You don’t need to tell us if you:
+- Change your occupation or the work duties that you originally told us about (other than aviation).
+- Travel for recreation, no matter how long you are travelling for or where you are travelling to.
+- Take up a new risky hobby like skydiving, scuba diving or quad-biking. Remember, you must tell us if you take up flying or any other hobbies that involve aviation (activities involving piloting or training to pilot any motorised aircraft).
+- Start smoking, vaping or using other tobacco products.
+
+---
+*(Cover Proposal number: 109967710)*
+*(Page 12 of 22)*
+================================================================================
+
+--- Page 13 ---
+
+Here is the extracted text from the document image, preserving the formatting and structure:
+
+---
+
+# Growth projections
+
+**Details of how the premium and cover will grow over time (Forrest Gorczany)**
+
+This section provides detailed tables showing how the cover you've chosen for each financial need and life insured on your BrightRock policy will grow over time.
+
+Each table shows the rand amount of cover you have for the specific financial need and insured event, and how we expect it to grow over the years based on the choices you've made. It also shows your expected monthly premiums in years to come for that cover, and when the cover will end.
+
+It’s very important to us that you have absolute certainty about what you can expect from your BrightRock cover. Please take the time to look carefully at this information, so that you are fully informed about how your BrightRock cover will perform in years to come.
+
+If you've got any questions, please speak to your financial adviser. You're also welcome to contact us if you need us to explain anything shown in the tables.
+
+---
+*(Navigation links at the bottom)*
+- Home
+- Back to the start of this section
+
+---
+*Cover Proposal number: 109967710*
+*Page 13 of 22*
+================================================================================
+
+--- Page 14 ---
+
+Here is the extracted text from the document image, formatted with markdown tables and preserved structure:
+
+---
+
+# Debt needs for Forrest
+
+| Debt cover option: | Capital |
+|--------------------|---------|
+| Business assurance |         |
+| Increase your debt cover: | No |
+| Premium increase option: | Level premium |
+| Outstanding debt term: | 36 months |
+| Debt interest rate: | N/A |
+
+| Yearly cover increase, and yearly pay-out increase for recurring claim payments | 0% |
+
+| Date       | Age next | Total monthly premium | Cover for an illness or injury with a financial impact: |
+|------------|----------|-----------------------|--------------------------------------------------------|
+|            |          |                       | That you can recover from | That’s permanent | That’s caused by death |
+| 1 August 2019 | 54       | R2,096.93             | R0 monthly (0%)           | R5,000,000       | R5,000,000             |
+| 1 June 2020   | 55       | R2,096.93             | R0 monthly (0%)           | R5,000,000 (0%)  | R5,000,000 (0%)        |
+| 1 June 2021   | 56       | R2,096.93             | R0 monthly (0%)           | R5,000,000 (0%)  | R5,000,000 (0%)        |
+| 1 June 2022   | 57       | R2,096.93             | R0 monthly (0%)           | R5,000,000 (0%)  | R5,000,000 (0%)        |
+
+---
+Cover Proposal number: 109967710
+Page 14 of 22
+================================================================================
+
+--- Page 15 ---
+
+Here is the extracted text from the document image, preserving the formatting and structure:
+
+---
+
+# About your rights
+
+---
+
+## You can cancel in 31 days if you change your mind
+
+If you accept our terms, but later change your mind about your BrightRock policy, you have 31 days from when we send you your policy document to cancel your policy with a full refund.
+
+---
+
+## Check with your adviser before you replace a policy
+
+If you're getting better value, replacing a life insurance policy can be a good decision. But it's not always in your best interest. So please make sure you and your financial adviser talk about the pros and cons of replacing a policy. If you decide to go with this proposal and you're replacing an existing policy, you must sign the Replacement Advice Record completed by your adviser.
+
+---
+
+## BrightRock’s licence and compliance information
+
+- BrightRock has the appropriate professional indemnity insurance.
+- We publish BrightRock’s conflict of interest policy at [www.brightrock.co.za](http://www.brightrock.co.za).
+
+---
+
+## Contact us
+
+You can phone, email or write to us
+
+Telephone: 0860 00 77 44
+Email: [service@brightrock.co.za](mailto:service@brightrock.co.za)
+PostNet Suite #280, Private Bag x30500, Houghton, Gauteng, 2041
+165 West Street, Sandton, Gauteng, 2146
+
+---
+
+## If you ever have a complaint
+
+We hope never to give you any cause for complaint. But if you're ever unhappy with our service, please let us know. You can reach our complaints-resolution department at [complaints@brightrock.co.za](mailto:complaints@brightrock.co.za) or on 0860 00 77 44.
+
+If you've got any complaints or questions about the advice you've received, please take this up with your financial adviser first. If you can't reach your financial adviser or if your adviser can't assist, you can contact BrightRock’s compliance department at [compliance@brightrock.co.za](mailto:compliance@brightrock.co.za).
+
+If we're not able to resolve the problem, you can contact these independent industry bodies to lodge a formal complaint:
+
+### National Financial Ombud Scheme
+
+The National Financial Ombud Scheme’s role is to resolve financial services complaints fairly, impartially, and efficiently to financial service providers and their customers. The services and support for resolving issues between long-term insurance companies and their customers, which used to be provided by the Ombudsman for Long-term Insurance, are now available for both individuals and companies under the NFO umbrella, which combines four separate Ombud schemes that existed before in South Africa: the Banking Ombud, the Credit Ombud, the Long-term Insurance Ombud, and the Short-Term Insurance Ombudsman.
+
+**Johannesburg**
+110 Oxford Road, Houghton Estate, Johannesburg, Gauteng, 2198
+
+**Cape Town**
+Claremont Central Building, 6th Floor, 6 Vineyard Road, Claremont, Western Province, 7700
+[info@nfosa.co.za](mailto:info@nfosa.co.za)
+
+Tel: 0860 80 09 00 | WhatsApp: 066 473 0157
+
+---
+Cover Proposal number: 109967710
+Page 15 of 22
+================================================================================
+
+--- Page 16 ---
+
+Here is the extracted text from the document image, preserving the formatting and structure:
+
+---
+
+### The FAIS Ombud
+
+The FAIS Ombud’s role is to mediate fairly and independently between clients, financial advisers and insurance companies. The Ombud follows the provisions of the Financial Advisory and Intermediary Services (FAIS) Act:
+
+PO Box 41, Menlyn Park, 0063
+125 Dallas Avenue Menlyn Central, Waterkloof Glen, Pretoria, 0010
+info@faisombud.co.za | Tel: 012 762 5000 | 0860 66 32 74
+
+### Whistle Blowers
+
+At BrightRock, we’re committed to behaving ethically and honestly, in a way that’s fair and transparent. That’s why we’ve also introduced a confidential whistleblowing hotline if you’d like to make an anonymous report. This service allows you to anonymously report any behaviour, incident or suspected incident that you believe to be misconduct or illegal.
+
+This service is operated by an independent third-party and all reports are treated with the utmost confidentiality and care.
+
+Postal address: Freepost KZN665, Musgrave, 4062
+Email: brightrock@whistleblowing.co.za
+Tel: 0800 212 602 (this toll-free number is the dedicated number for fraud incidents for BrightRock’s attention)
+Fax: 0800 212 689 | SMS: 33490
+Website: [www.whistleblowing.co.za](http://www.whistleblowing.co.za) (you’ll be asked to enter the toll-free number 0800 212 602 to help Whistle Blowers identify fraud incidents for BrightRock’s attention)
+Mobile app: The Whistle Blowers mobile application is available on Google Play and the Apple App Store
+WhatsApp Chatbot: 031 308 4664
+
+---
+================================================================================
+
+--- Page 17 ---
+
+# Accepting this Cover Proposal
+
+---
+
+## Accepting Cover Proposal number: 109967710
+
+By signing this Cover Proposal, you confirm that this is an accurate summary of the discussion you and your financial adviser had about your BrightRock cover. You also confirm that you wish to accept this Cover Proposal, that you have read and understood and accept the terms and conditions of this Cover Proposal, and give BrightRock permission to go ahead with our underwriting process and activating your cover. You understand that for us to go ahead, we will ask you financial and medical questions, and might ask you to have certain medical tests, including an HIV test. Based on your answers and test results, we may make changes to the terms we offer you and may even turn you down.
+
+If you accept this Cover Proposal, then you'll need to complete a proposal form to apply for the cover. Here's what will happen next:
+
+1. Your adviser can go ahead and complete your proposal form online and we will then contact you to answer some health, financial and lifestyle questions. We'll also contact you to answer these questions if you complete our short proposal form, either on paper or on a fillable PDF document. If you would prefer to complete your own health questions, or complete them with your adviser's help, you must complete a full proposal form, also either on paper or on a fillable PDF document.
+
+2. When we receive the completed form, we'll call you to confirm your acceptance of your Cover Proposal. We will also call the premium payer if they're different from the policy owner, and they either haven't signed the bank details or the proposal form was completed electronically, online or on the fillable PDF. We won't call you if you have signed the terms and conditions of your policy and sent these to us.
+
+3. If we've got any more questions about your health, we'll set up an appointment to call you at a time and place that suits you – this call will be confidential. We will only contact you if you and your adviser have given us permission to do so. Otherwise, we will ask your adviser to get the missing information from you.
+
+4. If we need you to have only blood tests, or we need you to give us other health information that a nurse can confirm, we'll make an appointment with you for a BrightRock nurse to visit you between 07:00 and 19:00 on weekdays.
+
+5. Once we've finalised everything, we'll activate your full cover and send you your BrightRock Owner's Manual.
+
+We comply with all industry regulations and legislation applicable to BrightRock's business and products. We will at all times comply with industry regulations in the way we receive, store and share your information. You understand and agree that this form, together with your BrightRock proposal form and Owner's Manual, will form part of BrightRock's contract with you.
+
+### What to do:
+If you want to go ahead with this BrightRock Cover Proposal, please tell your financial adviser that you wish to accept the terms set out in it. Otherwise, print this page, sign it and hand it to your financial adviser or email it to BrightRock at [service@brightrock.co.za](mailto:service@brightrock.co.za).
+
+---
+
+Signature of the policy owner ________________________________ Date ___________
+
+Signature of the policy payer (if different to the policy owner) ________________________________ Date ___________
+
+---
+Cover Proposal number: 109967710
+Page 17 of 22
+================================================================================
+
+--- Page 18 ---
+
+Here is the extracted text from the document image, formatted with markdown for tables and preserved structure:
+
+---
+
+# Your BrightRock dictionary
+
+This section contains a glossary of some of the BrightRock and industry terms used in this document.
+
+| Term                                      | Meaning                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+================================================================================
+
+--- Page 19 ---
+
+Here is the extracted text from the document image, formatted in a structured markdown table:
+
+```markdown
+| **Term**                          | **Definition**                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Claim event date**              | The claim event date is the date when all claim criteria are first met. This might be the same date as the date of diagnosis of the illness or the date that the injury happened, but might also be a bit later depending on the claim criteria. This is also the date that will be used if there are any changes that need to be made to your policy after a claim, and the date that will be used to determine whether facilities such as the cover conversion, extra cover buy-up and yearly secured cover facility remain available. |
+| **Claims exclusion**              | A list of specific conditions, circumstances or events that your BrightRock policy will not cover. Our general claims exclusions apply to the life insured any second life with cover, or any children under the age of 18 covered on the policy.                                                                                                                                                                                                                                                                                                                                 |
+| **Clinical definitions**          | A list of the clinical conditions that we cover, which includes the specific clinical criteria that we use to assess whether the condition qualifies for a claim.                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Clinical best practice**        | A proven set of clinical guidelines, standards and benchmarks that doctors generally agree is the most effective and appropriate way to treat and manage an illness or injury.                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Cognitive assessments**         | A set of tests done by a doctor or occupational therapist to check how well you are able to do certain thinking, remembering and problem-solving tasks.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Consumer price inflation**      | BrightRock uses the rate of change in the Consumer Price Index as a benchmark for the rate at which we expect consumer inflation to increase over time. Consumer inflation is the average rate at which the cost of consumer goods goes up. Statistics SA publishes the Consumer Price Index monthly, based on the average weighted cost of a specific basket of household goods.                                                                                                                                                                                                                                                                                                                                                                                                 |
+| **Cover conversion facility**     | The cover conversion facility is an automatic feature on standard BrightRock policies. It converts the premiums you pay for a need that falls away to buy cover that you do need without any medical underwriting.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+================================================================================
+
+--- Page 20 ---
+
+Here is the extracted text from the document image, formatted in markdown:
+
+---
+
+| **Term**                                      | **Definition**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+================================================================================
+
+--- Page 21 ---
+
+Here is the extracted text from the document image, formatted in a markdown table for clarity:
+
+```markdown
+| **Term**                          | **Definition**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+================================================================================
+
+--- Page 22 ---
+
+Here is the extracted text from the document image, preserving the structure and formatting:
+
+---
+
+**Underwriting group**
+The cover in an underwriting group is triggered by the same insured events and uses similar criteria for a claim. Our four underwriting groups are:
+- Temporary expenses cover
+- Permanent expenses cover
+- Additional expense needs cover
+- Death cover
+
+**Waiting period**
+The period of time that must pass between the date that you first meet the claims criteria and the date we’ll start paying your claim. The life insured’s event must meet the claim criteria continuously for the full duration of the waiting period. Only once the waiting period has passed, and if the life insured still meets the claims criteria, will we be able to start making any claim payments.
+
+**Whole of life**
+Cover that stays in place until you die.
+
+**Yearly secured cover facility**
+A feature on standard BrightRock policies that allows you to buy the lump-sum amount of cover that has decreased each year, in each year when the lump-sum cover for any of your income needs reduce, with minimal underwriting. This option gives you the certainty of maintaining your cover levels at their highest point for your income needs on death cover.
+
+---
+**Navigation Links:**
+- [Home](#)
+- [Back to the start of this section](#)
+
+---
+BrightRock Life Ltd is a licensed financial services provider and life insurer. Company registration no: 1996/014618/06, FSP 11643.
+Copyright © December 2025 BrightRock. All rights reserved. Terms and conditions apply. Version 10.0.
+
+---
+Cover Proposal number: 109967710
+Page 22 of 22
+================================================================================
+
